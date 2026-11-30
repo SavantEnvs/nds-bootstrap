@@ -1,0 +1,8 @@
+project: savantenvs/nds-bootstrap
+target: fat-hb
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fat-hb/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/fuzz_fat_hb
+    libfuzzer: true

@@ -1,0 +1,5 @@
+out/
+/fuzz_*
+/lzss_test
+/selftest
+/selftest_ini

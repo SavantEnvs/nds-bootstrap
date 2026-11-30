@@ -1,0 +1,8 @@
+project: savantenvs/nds-bootstrap
+target: fat-retail
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fat-retail/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/fuzz_fat_retail
+    libfuzzer: true
